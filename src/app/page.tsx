@@ -308,13 +308,6 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <div className="mt-10 text-center">
-            <Link href="/solutions"
-              className="group inline-flex items-center gap-2 rounded-full border border-gray-200 px-7 py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600 hover:shadow-md">
-              Explore Solutions
-              <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -351,13 +344,6 @@ export default function Home() {
               </Link>
             ))}
           </div>
-          <div className="mt-10 text-center">
-            <Link href="/services"
-              className="group inline-flex items-center gap-2 rounded-full border border-gray-200 px-7 py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600 hover:shadow-md">
-              View All Services
-              <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -385,24 +371,6 @@ export default function Home() {
                 <p className="mt-2 text-sm text-gray-500 leading-relaxed">{ind.desc}</p>
               </div>
             ))}
-          </div>
-          <div className="mt-10 text-center">
-            <Link href="/contact"
-              className="group inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
-              style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
-              Find a Solution for Your Business
-              <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
-            </Link>
-          </div>
-          {/* visual — logo on card */}
-          <div className="relative flex justify-center overflow-hidden py-6">
-            <div className="relative rounded-3xl flex items-center justify-center p-6 shadow-2xl bg-white border border-gray-100">
-              <Image src="/web.jpeg" alt="Alvino Technologies" width={340} height={120} className="w-72 sm:w-96 h-auto object-contain" />
-            </div>
-            <div className="absolute -bottom-5 -right-5 h-24 w-24 rounded-2xl opacity-20 hidden sm:block"
-              style={{background:"linear-gradient(135deg,#a855f7,#6366f1)"}} />
-            <div className="absolute -top-5 -left-5 h-16 w-16 rounded-xl opacity-15 hidden sm:block"
-              style={{background:"linear-gradient(135deg,#6366f1,#a855f7)"}} />
           </div>
         </div>
       </section>
@@ -433,13 +401,6 @@ export default function Home() {
                 <p className="mt-2 text-xs text-gray-500 leading-relaxed">{step.desc}</p>
               </div>
             ))}
-          </div>
-          <div className="mt-10 text-center">
-            <Link href="/contact"
-              className="group inline-flex items-center gap-2 rounded-full border border-gray-200 px-7 py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600 hover:shadow-md">
-              Start a Conversation
-              <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
-            </Link>
           </div>
         </div>
       </section>
@@ -482,7 +443,7 @@ export default function Home() {
               style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
               <div aria-hidden className="absolute inset-0 opacity-10"
                 style={{ backgroundImage: "radial-gradient(circle at 30% 30%, white 1px, transparent 1px)", backgroundSize: "28px 28px" }} />
-              <Image src="/logo.png" alt="Inquib" width={200} height={200} className="object-contain relative z-10 w-36 sm:w-48 h-auto" />
+              <Image src="/nav.png" alt="Inquib" width={200} height={200} className="object-contain relative z-10 w-36 sm:w-48 h-auto" />
             </div>
             <div className="absolute -bottom-5 -right-5 h-24 w-24 rounded-2xl opacity-20 hidden sm:block"
               style={{ background: "linear-gradient(135deg,#0099ff,#0044bb)" }} />
@@ -506,10 +467,6 @@ export default function Home() {
             technology. Our goal is to bring skilled people together, understand real business challenges,
             and create solutions that help businesses operate more efficiently and pursue new opportunities.
           </p>
-          <Link href="/about"
-            className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700 transition-colors">
-            Learn More About Us →
-          </Link>
         </div>
       </section>
 

@@ -56,7 +56,7 @@ export default function AboutPage() {
       <section className="bg-white border-b border-gray-100 py-20 relative overflow-hidden">
         <div aria-hidden className="pointer-events-none absolute inset-0"
           style={{ background: "radial-gradient(ellipse at 80% 50%, rgba(0,68,187,0.06) 0%, transparent 60%)" }} />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-12 lg:grid-cols-2 items-center">
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-10 grid-cols-1 lg:grid-cols-2 items-center">
           <div>
             <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-4">About Inquib</p>
             <h1 className="text-4xl font-extrabold text-gray-900 sm:text-5xl lg:text-6xl leading-tight">
@@ -74,25 +74,25 @@ export default function AboutPage() {
               We are not simply a company that builds websites. We work to understand your business
               challenges and develop technology that supports how you actually operate.
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4">
               <Link href="/contact"
-                className="group inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
+                className="group inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
                 style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
                 Discuss Your Project
                 <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
               </Link>
               <Link href="/services"
-                className="inline-flex items-center gap-2 rounded-full border border-gray-300 px-7 py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600">
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 px-7 py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600">
                 View Our Services
               </Link>
             </div>
           </div>
-          <div className="flex justify-center">
+          <div className="hidden lg:flex justify-center">
             <div className="relative h-72 w-72 rounded-3xl flex items-center justify-center shadow-xl overflow-hidden"
               style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
               <div aria-hidden className="absolute inset-0 opacity-10"
                 style={{ backgroundImage: "radial-gradient(circle at 30% 30%, white 1px, transparent 1px)", backgroundSize: "28px 28px" }} />
-              <Image src="/logo.jpeg" alt="Inquib" width={180} height={180} className="object-contain relative z-10" />
+              <Image src="/nav.png" alt="Inquib" width={180} height={180} className="object-contain relative z-10" />
             </div>
           </div>
         </div>
@@ -100,8 +100,8 @@ export default function AboutPage() {
 
       {/* ── Mission & Vision ── */}
       <section className="bg-gray-50 py-14 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-8 lg:grid-cols-2">
-          <div className="rounded-2xl bg-white border border-gray-100 p-10 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-6 sm:gap-8 grid-cols-1 lg:grid-cols-2">
+          <div className="rounded-2xl bg-white border border-gray-100 p-7 sm:p-10 shadow-sm hover:shadow-xl transition-all duration-300">
             <span className="inline-block rounded-full bg-blue-50 px-4 py-1.5 text-xs font-bold text-blue-600 uppercase tracking-widest mb-5">Our Mission</span>
             <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Making useful technology accessible to more businesses.</h2>
             <p className="text-gray-600 leading-relaxed">
@@ -114,7 +114,7 @@ export default function AboutPage() {
               solutions that help businesses operate more efficiently and pursue new opportunities.
             </p>
           </div>
-          <div className="rounded-2xl bg-white border border-gray-100 p-10 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div className="rounded-2xl bg-white border border-gray-100 p-7 sm:p-10 shadow-sm hover:shadow-xl transition-all duration-300">
             <span className="inline-block rounded-full bg-blue-50 px-4 py-1.5 text-xs font-bold text-blue-600 uppercase tracking-widest mb-5">Our Vision</span>
             <h2 className="text-2xl font-extrabold text-gray-900 mb-4">A trusted technology partner for businesses that want to grow.</h2>
             <p className="text-gray-600 leading-relaxed">
@@ -139,9 +139,9 @@ export default function AboutPage() {
               These are the principles that guide how we approach every project and every client relationship.
             </p>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {values.map(v => (
-              <div key={v.title} className="group rounded-2xl bg-gray-50 border border-gray-100 p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white">
+              <div key={v.title} className="group rounded-2xl bg-gray-50 border border-gray-100 p-6 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white">
                 <span className="text-3xl">{v.icon}</span>
                 <h3 className="mt-4 text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{v.title}</h3>
                 <p className="mt-2 text-sm text-gray-500 leading-relaxed">{v.desc}</p>
@@ -161,10 +161,10 @@ export default function AboutPage() {
               We focus on being a practical, honest technology partner — not on impressive-sounding claims.
             </p>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
             {principles.map(p => (
               <div key={p.title}
-                className="group rounded-2xl bg-white border border-gray-100 p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                className="group rounded-2xl bg-white border border-gray-100 p-6 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                 <span className="text-3xl">{p.icon}</span>
                 <h3 className="mt-4 text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{p.title}</h3>
                 <p className="mt-2 text-sm text-gray-500 leading-relaxed">{p.desc}</p>
@@ -203,10 +203,10 @@ export default function AboutPage() {
               A clear, straightforward process designed to keep you informed and in control at every stage.
             </p>
           </div>
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3">
             {steps.map((step, i) => (
               <div key={step.n}
-                className="group relative rounded-2xl border border-gray-100 bg-gray-50 p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white overflow-hidden">
+                className="group relative rounded-2xl border border-gray-100 bg-gray-50 p-6 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white overflow-hidden">
                 <span className="absolute top-5 right-6 text-6xl font-extrabold text-gray-100 select-none transition-colors duration-300 group-hover:text-blue-50">
                   {step.n}
                 </span>
@@ -220,7 +220,7 @@ export default function AboutPage() {
             ))}
           </div>
 
-          <div className="mt-14 rounded-2xl p-8 text-center"
+          <div className="mt-14 rounded-2xl p-6 sm:p-8 text-center"
             style={{ background: "linear-gradient(135deg,rgba(0,68,187,0.06),rgba(0,153,255,0.06))" }}>
             <p className="text-lg font-bold text-gray-900">Ready to discuss your project?</p>
             <p className="mt-2 text-gray-500 text-sm">We are happy to answer questions and explore how we can help your business.</p>
@@ -240,15 +240,15 @@ export default function AboutPage() {
           <p className="mt-4 text-gray-500">
             If you have a business challenge and want to explore how technology might help, we would be glad to hear from you.
           </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <div className="mt-8 flex flex-col sm:flex-row flex-wrap justify-center gap-4">
             <Link href="/contact"
-              className="group inline-flex items-center gap-2 rounded-full px-8 py-4 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
+              className="group inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
               style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
               Contact Us
               <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
             </Link>
             <Link href="/services"
-              className="inline-flex items-center gap-2 rounded-full border border-gray-300 px-8 py-4 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600">
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 px-8 py-4 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600">
               View Our Services →
             </Link>
           </div>

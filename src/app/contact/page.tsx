@@ -34,18 +34,18 @@ export default function ContactPage() {
     <div className="pt-20">
 
       {/* ── Hero ── */}
-      <section className="bg-white border-b border-gray-100 py-20 relative overflow-hidden">
+      <section className="bg-white border-b border-gray-100 py-12 sm:py-20 relative overflow-hidden">
         <div aria-hidden className="pointer-events-none absolute inset-0"
           style={{ background: "radial-gradient(ellipse at 60% 50%, rgba(0,68,187,0.06) 0%, transparent 60%)" }} />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-4">Get In Touch</p>
-          <h1 className="text-4xl font-extrabold text-gray-900 sm:text-5xl">
+          <h1 className="text-3xl font-extrabold text-gray-900 sm:text-4xl lg:text-5xl">
             {"Let's Discuss Your Business"}
             <span className="block bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
               and How We Can Help.
             </span>
           </h1>
-          <p className="mt-5 max-w-xl mx-auto text-gray-500 text-lg">
+          <p className="mt-4 max-w-xl mx-auto text-gray-500 text-base sm:text-lg">
             Tell us about your business and your requirements. We respond to every enquiry and will
             get back to you promptly.
           </p>
@@ -54,7 +54,7 @@ export default function ContactPage() {
 
       {/* ── Form + info ── */}
       <section className="bg-gray-50 py-12 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-16 lg:grid-cols-5">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-10 grid-cols-1 lg:grid-cols-5">
 
           {/* EmailJS-powered contact form */}
           <ContactForm />
@@ -110,7 +110,7 @@ export default function ContactPage() {
 
             <div>
               <p className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-3">Connect With Us</p>
-              <div className="flex gap-3">
+              <div className="flex flex-wrap gap-3">
                 {[
                   { label: "LinkedIn",  href: "https://www.linkedin.com/company/144016158/admin/edit/?editPageActiveTab=info" },
                   { label: "Instagram", href: "https://www.instagram.com/alvino_technologies?obrf=MWFxMWJ5bm45aG5kcg==" },

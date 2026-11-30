@@ -153,14 +153,13 @@ export default function TermsPage() {
         </div>
       </section>
 
-      {/* Content */}
-      <section className="bg-gray-50 py-16">
+      <section className="bg-gray-50 py-10 sm:py-16">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div className="space-y-8">
+          <div className="space-y-6 sm:space-y-8">
             {sections.map(s => (
               <div key={s.title}
-                className="bg-white rounded-2xl border border-gray-100 p-8 shadow-sm hover:shadow-md transition-shadow">
-                <h2 className="text-lg font-bold text-gray-900 mb-4">{s.title}</h2>
+                className="bg-white rounded-2xl border border-gray-100 p-5 sm:p-8 shadow-sm hover:shadow-md transition-shadow">
+                <h2 className="text-base sm:text-lg font-bold text-gray-900 mb-4">{s.title}</h2>
                 <div className="text-sm text-gray-600 leading-relaxed space-y-3">
                   {s.content.split("\n\n").map((para, i) => (
                     <p key={i}
@@ -177,7 +176,7 @@ export default function TermsPage() {
           </div>
 
           {/* Bottom nav */}
-          <div className="mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-gray-200">
+          <div className="mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-gray-200 flex-wrap">
             <Link href="/"
               className="group inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-blue-600 transition-colors">
               <svg className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-0.5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">

@@ -127,10 +127,10 @@ export default function ServicesPage() {
       {/* ── Services grid ── */}
       <section className="bg-white py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-8 md:grid-cols-2">
+          <div className="grid gap-6 grid-cols-1 md:grid-cols-2">
             {services.map(s => (
               <div key={s.title}
-                className="group relative rounded-2xl border border-gray-100 bg-gray-50 p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white overflow-hidden">
+                className="group relative rounded-2xl border border-gray-100 bg-gray-50 p-6 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white overflow-hidden">
                 <span className="absolute left-0 top-6 bottom-6 w-1 rounded-full opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                   style={{ background: "linear-gradient(to bottom,#0044bb,#0099ff)" }} />
                 <span className={`inline-flex h-14 w-14 items-center justify-center rounded-2xl ${s.bg} ${s.tc} transition-transform duration-300 group-hover:scale-110`}>
@@ -162,9 +162,9 @@ export default function ServicesPage() {
               A clear and transparent process so you always know where your project stands.
             </p>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
             {process.map(p => (
-              <div key={p.step} className="group rounded-2xl bg-white border border-gray-100 p-6 shadow-sm text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+              <div key={p.step} className="group rounded-2xl bg-white border border-gray-100 p-5 shadow-sm text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                 <span className="inline-block text-3xl font-extrabold bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">{p.step}</span>
                 <h3 className="mt-3 text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{p.title}</h3>
                 <p className="mt-2 text-sm text-gray-500 leading-relaxed">{p.desc}</p>
@@ -174,10 +174,9 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* ── CTA ── */}
-      <section className="bg-white border-t border-gray-100 py-20 text-center">
+      <section className="bg-white border-t border-gray-100 py-16 sm:py-20 text-center">
         <div className="mx-auto max-w-2xl px-4">
-          <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">Not sure which service you need?</h2>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 sm:text-4xl">Not sure which service you need?</h2>
           <p className="mt-4 text-gray-500">
             Tell us about your business and your challenges. We will listen and recommend a practical approach.
           </p>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { posts } from "./data";
+import NewsletterForm from "../components/NewsletterForm";
 
 export const metadata: Metadata = {
   title: "Blog — Inquib",
@@ -44,7 +45,7 @@ export default function BlogPage() {
           {/* Featured */}
           <Link
             href={`/blog/${featured.slug}`}
-            className="group mb-14 grid gap-8 rounded-3xl border border-gray-100 bg-gray-50 p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 lg:grid-cols-2"
+            className="group mb-10 sm:mb-14 grid gap-6 sm:gap-8 rounded-3xl border border-gray-100 bg-gray-50 p-5 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 lg:grid-cols-2"
           >
             <div className="flex flex-col justify-center">
               <div className="flex items-center gap-3 mb-4">
@@ -69,16 +70,16 @@ export default function BlogPage() {
                 <span className="ml-auto text-xs text-gray-400">{featured.date} · {featured.read}</span>
               </div>
             </div>
-            <div className="flex items-center justify-center rounded-2xl bg-gray-100 min-h-[200px]">
+            <div className="flex items-center justify-center rounded-2xl bg-gray-100 min-h-[160px] sm:min-h-[200px]">
               <span className="text-7xl opacity-20">📝</span>
             </div>
           </Link>
 
           {/* Rest */}
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map(p => (
               <Link key={p.slug} href={`/blog/${p.slug}`}
-                className="group flex flex-col rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                className="group flex flex-col rounded-2xl border border-gray-100 bg-white p-5 sm:p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                 <span className={`inline-block self-start rounded-full px-3 py-1 text-xs font-semibold mb-4 ${tagColors[p.tag] ?? "bg-gray-100 text-gray-600"}`}>
                   {p.tag}
                 </span>
@@ -100,21 +101,15 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* ── Newsletter CTA ── light, no dark bg */}
+      {/* ── Newsletter CTA ── */}
       <section className="bg-gray-50 border-t border-gray-100 py-12 sm:py-20">
         <div className="mx-auto max-w-2xl px-4 text-center">
           <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Newsletter</p>
           <h2 className="text-3xl font-extrabold text-gray-900">Stay in the Loop</h2>
-          <p className="mt-4 text-gray-500">Get new posts from the Inquib team delivered to your inbox — no spam, ever.</p>
-          <form className="mt-8 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-            <input type="email" required placeholder="your@email.com"
-              className="flex-1 rounded-full border border-gray-200 bg-white px-5 py-3 text-sm text-gray-900 placeholder-gray-400 outline-none hover:border-blue-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition-all" />
-            <button type="submit"
-              className="rounded-full px-6 py-3 text-sm font-bold text-white hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200"
-              style={{background:"linear-gradient(135deg,#0044bb,#0099ff)"}}>
-              Subscribe →
-            </button>
-          </form>
+          <p className="mt-4 text-gray-500">
+            Get new posts from the Inquib team delivered to your inbox — no spam, ever.
+          </p>
+          <NewsletterForm />
         </div>
       </section>
     </div>

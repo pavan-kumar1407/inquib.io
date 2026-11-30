@@ -103,10 +103,10 @@ export default function SolutionsPage() {
 
       {/* ── Solutions grid ── */}
       <section className="bg-white py-14 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-8 md:grid-cols-2">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-6 grid-cols-1 md:grid-cols-2">
           {solutions.map(s => (
             <div key={s.title}
-              className="group rounded-2xl border border-gray-100 bg-gray-50 p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white flex flex-col">
+              className="group rounded-2xl border border-gray-100 bg-gray-50 p-6 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white flex flex-col">
               <span className={`inline-block self-start rounded-full px-3 py-1 text-xs font-bold mb-4 ${s.tagStyle}`}>{s.tag}</span>
               <h2 className="text-xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{s.title}</h2>
               <p className="mt-3 text-sm text-gray-500 leading-relaxed">{s.desc}</p>
@@ -140,10 +140,10 @@ export default function SolutionsPage() {
               We focus on being straightforward, practical, and easy to work with — not on impressive-sounding claims.
             </p>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {reasons.map(r => (
               <div key={r.title}
-                className="group rounded-2xl bg-white border border-gray-100 p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                className="group rounded-2xl bg-white border border-gray-100 p-6 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                 <span className="text-3xl">{r.icon}</span>
                 <h3 className="mt-4 text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{r.title}</h3>
                 <p className="mt-2 text-sm text-gray-500 leading-relaxed">{r.desc}</p>
@@ -160,7 +160,7 @@ export default function SolutionsPage() {
           <p className="mt-4 text-gray-500">
             Tell us about your business and what you are trying to achieve. We will discuss your options honestly.
           </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <div className="mt-8 flex flex-col sm:flex-row flex-wrap justify-center gap-4">
             <Link href="/contact"
               className="group inline-flex items-center gap-2 rounded-full px-8 py-4 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
               style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
