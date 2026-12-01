@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 
 const slides = [
@@ -55,18 +55,23 @@ export default function HeroSlider() {
   const [current, setCurrent] = useState(0);
   const [animating, setAnimating] = useState(false);
 
-  useEffect(() => {
-    const timer = setInterval(() => goTo((current + 1) % slides.length), 5000);
-    return () => clearInterval(timer);
-  }, [current]);
-
-  function goTo(index: number) {
-    if (index === current || animating) return;
+  const goTo = useCallback((index: number) => {
+    if (animating) return;
     setAnimating(true);
     setTimeout(() => {
       setCurrent(index);
       setAnimating(false);
     }, 350);
+  }, [animating]);
+
+  useEffect(() => {
+    const timer = setInterval(() => goTo((current + 1) % slides.length), 5000);
+    return () => clearInterval(timer);
+  }, [current, goTo]);
+
+  function handleDotClick(index: number) {
+    if (index === current) return;
+    goTo(index);
   }
 
   const slide = slides[current];
@@ -131,7 +136,7 @@ export default function HeroSlider() {
         {slides.map((_, i) => (
           <button
             key={i}
-            onClick={() => goTo(i)}
+            onClick={() => handleDotClick(i)}
             aria-label={`Go to slide ${i + 1}`}
             className={`rounded-full transition-all duration-300 ${
               i === current
@@ -141,7 +146,7 @@ export default function HeroSlider() {
           />
         ))}
 
-        {/* Progress bar */}
+        {/* Progress bar — @keyframes heroProgress lives in globals.css */}
         <div className="ml-2 flex-1 max-w-[72px] h-0.5 bg-gray-200 rounded-full overflow-hidden">
           <div
             key={current}
@@ -150,13 +155,6 @@ export default function HeroSlider() {
           />
         </div>
       </div>
-
-      <style>{`
-        @keyframes heroProgress {
-          from { width: 0% }
-          to   { width: 100% }
-        }
-      `}</style>
     </div>
   );
 }

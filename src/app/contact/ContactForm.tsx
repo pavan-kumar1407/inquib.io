@@ -43,8 +43,12 @@ export default function ContactForm() {
 
   return (
     <div className="lg:col-span-3 bg-white rounded-3xl border border-gray-100 shadow-sm p-5 sm:p-8">
-      <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Send us a message</h2>
-      <p className="text-sm text-gray-500 mb-8">We will get back to you within one business day.</p>
+      {status !== "success" && (
+        <>
+          <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Send us a message</h2>
+          <p className="text-sm text-gray-500 mb-8">We will get back to you within one business day.</p>
+        </>
+      )}
 
       {status === "success" ? (
         <div className="flex flex-col items-center justify-center py-12 text-center gap-4">

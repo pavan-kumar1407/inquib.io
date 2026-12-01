@@ -7,7 +7,7 @@ import HeroSlider from "./components/HeroSlider";
 const challenges = [
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
       </svg>
     ),
@@ -16,7 +16,7 @@ const challenges = [
   },
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/>
       </svg>
     ),
@@ -25,7 +25,7 @@ const challenges = [
   },
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <rect x="2" y="3" width="7" height="7" rx="1"/><rect x="15" y="3" width="7" height="7" rx="1"/><rect x="9" y="14" width="6" height="7" rx="1"/><path d="M5.5 10v4M18.5 10v4M12 10v4"/>
       </svg>
     ),
@@ -34,7 +34,7 @@ const challenges = [
   },
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
       </svg>
     ),
@@ -46,7 +46,7 @@ const challenges = [
 const services = [
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
       </svg>
     ),
@@ -56,7 +56,7 @@ const services = [
   },
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
       </svg>
     ),
@@ -66,7 +66,7 @@ const services = [
   },
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
       </svg>
     ),
@@ -76,7 +76,7 @@ const services = [
   },
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/>
       </svg>
     ),
@@ -86,7 +86,7 @@ const services = [
   },
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
       </svg>
     ),
@@ -96,7 +96,7 @@ const services = [
   },
   {
     icon: (
-      <svg className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
+      <svg aria-hidden="true" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/>
       </svg>
     ),
@@ -257,16 +257,16 @@ export default function Home() {
 
             {/* Floating service badges */}
             {[
-              { top: "top-4", right: "right-4", bg: "bg-blue-50", tc: "text-blue-600", label: "Website", icon: <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/></svg> },
-              { top: "top-[150px]", right: "-right-5", bg: "bg-green-50", tc: "text-green-600", label: "Automation", icon: <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg> },
-              { top: "top-[290px]", right: "-right-4", bg: "bg-orange-50", tc: "text-orange-500", label: "E-commerce", icon: <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg> },
-              { top: "bottom-[100px]", right: "-right-5", bg: "bg-sky-50", tc: "text-sky-500", label: "Consulting", icon: <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg> },
-              { top: "top-10", left: "left-2", bg: "bg-rose-50", tc: "text-rose-500", label: "Custom", icon: <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg> },
-              { top: "bottom-16", left: "left-2", bg: "bg-blue-50", tc: "text-blue-600", label: "Support", icon: <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg> },
+              { top: "top-4", right: "right-4", bg: "bg-blue-50", tc: "text-blue-600", label: "Website", icon: <svg aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/></svg> },
+              { top: "top-[150px]", right: "-right-5", bg: "bg-green-50", tc: "text-green-600", label: "Automation", icon: <svg aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg> },
+              { top: "top-[290px]", right: "-right-4", bg: "bg-orange-50", tc: "text-orange-500", label: "E-commerce", icon: <svg aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg> },
+              { top: "bottom-[100px]", right: "-right-5", bg: "bg-sky-50", tc: "text-sky-500", label: "Consulting", icon: <svg aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg> },
+              { top: "top-10", left: "left-2", bg: "bg-rose-50", tc: "text-rose-500", label: "Custom", icon: <svg aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg> },
+              { top: "bottom-16", left: "left-2", bg: "bg-blue-50", tc: "text-blue-600", label: "Support", icon: <svg aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg> },
             ].map(b => (
               <div key={b.label}
-                className={`absolute z-20 flex h-14 w-14 items-center justify-center rounded-2xl bg-white shadow-xl border border-gray-100 transition-all duration-200 hover:-translate-y-1 hover:shadow-2xl cursor-default ${b.top} ${b.right ?? ""} ${(b as { left?: string }).left ?? ""}`}
-                title={b.label}>
+                aria-label={b.label}
+                className={`absolute z-20 flex h-14 w-14 items-center justify-center rounded-2xl bg-white shadow-xl border border-gray-100 transition-all duration-200 hover:-translate-y-1 hover:shadow-2xl cursor-default ${b.top} ${b.right ?? ""} ${(b as { left?: string }).left ?? ""}`}>
                 <span className={`flex h-9 w-9 items-center justify-center rounded-xl ${b.bg} ${b.tc}`}>
                   {b.icon}
                 </span>

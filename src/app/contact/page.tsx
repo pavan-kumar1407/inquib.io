@@ -112,8 +112,8 @@ export default function ContactPage() {
               <p className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-3">Connect With Us</p>
               <div className="flex flex-wrap gap-3">
                 {[
-                  { label: "LinkedIn",  href: "https://www.linkedin.com/company/144016158/admin/edit/?editPageActiveTab=info" },
-                  { label: "Instagram", href: "https://www.instagram.com/alvino_technologies?obrf=MWFxMWJ5bm45aG5kcg==" },
+                  { label: "LinkedIn",  href: "https://www.linkedin.com/company/inquib/" },
+                  { label: "Instagram", href: "https://www.instagram.com/inquibtechnologies/" },
                   { label: "WhatsApp",  href: "https://wa.me/918925246499" },
                 ].map(s => (
                   <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer"

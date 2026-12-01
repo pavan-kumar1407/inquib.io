@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 const sections = [
   {
     title: "1. Acceptance of Terms",
-    content: `By accessing or using the Inquib website (inova.io) or engaging our services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
+    content: `By accessing or using the Inquib website or engaging our services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
 
 These terms apply to all visitors, clients, and anyone else who accesses or uses our website or engages our services.`,
   },

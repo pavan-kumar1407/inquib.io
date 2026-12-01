@@ -1,13 +1,7 @@
-"use client";
+"use cache";
 
-import { useEffect, useState } from "react";
-
-export default function FooterYear() {
-  const [year, setYear] = useState<number | null>(null);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
-
-  return <>{year ?? "2026"}</>;
+// Cached at build/deploy time — the copyright year is stable for the
+// lifetime of a deployment. "use cache" requires an async function.
+export default async function FooterYear() {
+  return <>{new Date().getFullYear()}</>;
 }

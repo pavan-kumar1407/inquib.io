@@ -1,6 +1,3 @@
-/* ── Google Fonts — loaded as plain CSS, no next/font module ── */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
-
 @import "tailwindcss";
 
 :root {
@@ -20,12 +17,18 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
 }
 
 code, pre, kbd {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono), monospace;
+}
+
+/* ── Hero slider progress bar animation ── */
+@keyframes heroProgress {
+  from { width: 0% }
+  to   { width: 100% }
 }
