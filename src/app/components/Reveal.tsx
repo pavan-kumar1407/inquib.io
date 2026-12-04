@@ -1,75 +1,72 @@
 "use client";
 
-import { CSSProperties, useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 
 type Variant = "up" | "fade" | "left" | "right";
 
 interface RevealProps {
-  children: React.ReactNode;
+  children: React.ReactElement<{ style?: React.CSSProperties; ref?: React.Ref<HTMLElement> }>;
   variant?: Variant;
   delay?: number;
-  className?: string;
 }
 
-const hidden: Record<Variant, CSSProperties> = {
-  up:    { opacity: 0, transform: "translateY(36px)" },
-  fade:  { opacity: 0, transform: "none" },
-  left:  { opacity: 0, transform: "translateX(-36px)" },
-  right: { opacity: 0, transform: "translateX(36px)" },
+const startTransform: Record<Variant, string> = {
+  up:    "translateY(40px)",
+  fade:  "translateY(0px)",
+  left:  "translateX(-40px)",
+  right: "translateX(40px)",
 };
 
-const visible: CSSProperties = {
-  opacity: 1,
-  transform: "none",
-};
-
+/**
+ * Reveal — clones the single child element and injects scroll-triggered
+ * animation via IntersectionObserver directly on that element's inline styles.
+ * No wrapper div, no extra DOM node.
+ */
 export default function Reveal({
   children,
   variant = "up",
   delay = 0,
-  className = "",
 }: RevealProps) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [revealed, setRevealed] = useState(false);
+  const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    // Respect prefers-reduced-motion
-    const prefersReduced = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-    if (prefersReduced) {
-      setRevealed(true);
-      return;
-    }
-
     const el = ref.current;
     if (!el) return;
 
+    // Skip animation if user prefers reduced motion
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      el.style.opacity = "1";
+      el.style.transform = "none";
+      return;
+    }
+
+    // Set hidden starting state immediately (before first paint)
+    el.style.opacity = "0";
+    el.style.transform = startTransform[variant];
+    el.style.transition = "none";
+
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          setTimeout(() => setRevealed(true), delay);
-          observer.unobserve(el);
-        }
+        if (!entry.isIntersecting) return;
+        observer.unobserve(el);
+
+        // One rAF to ensure the hidden state has been painted
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            el.style.transition = `opacity 0.65s cubic-bezier(0.16,1,0.3,1) ${delay}ms, transform 0.65s cubic-bezier(0.16,1,0.3,1) ${delay}ms`;
+            el.style.opacity = "1";
+            el.style.transform = "none";
+          });
+        });
       },
       { threshold: 0.1 }
     );
 
     observer.observe(el);
     return () => observer.disconnect();
-  }, [delay]);
+  }, [variant, delay]);
 
-  const style: CSSProperties = {
-    ...(revealed ? visible : hidden[variant]),
-    transition: revealed
-      ? `opacity 0.65s cubic-bezier(0.16,1,0.3,1) ${delay}ms, transform 0.65s cubic-bezier(0.16,1,0.3,1) ${delay}ms`
-      : "none",
-    willChange: "opacity, transform",
-  };
-
-  return (
-    <div ref={ref} style={style} className={className}>
-      {children}
-    </div>
-  );
+  // Clone child and attach ref — no wrapper element
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  return <>{(require("react") as any).cloneElement(children, { ref })}</>;
 }

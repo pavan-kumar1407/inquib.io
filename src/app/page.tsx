@@ -287,19 +287,21 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-gray-50 py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal variant="up" className="text-center mb-10 sm:mb-14">
-            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Common Challenges</p>
-            <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
-              Every Business Has Challenges.<br className="hidden sm:block" /> Technology Can Help.
-            </h2>
-            <p className="mt-4 max-w-2xl mx-auto text-gray-500">
-              Managing a growing business takes time, coordination, and the right tools. When processes
-              remain manual or a business lacks a strong online presence, opportunities can be harder to capture.
-            </p>
+          <Reveal variant="up">
+            <div className="text-center mb-10 sm:mb-14">
+              <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Common Challenges</p>
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                Every Business Has Challenges.<br className="hidden sm:block" /> Technology Can Help.
+              </h2>
+              <p className="mt-4 max-w-2xl mx-auto text-gray-500">
+                Managing a growing business takes time, coordination, and the right tools. When processes
+                remain manual or a business lacks a strong online presence, opportunities can be harder to capture.
+              </p>
+            </div>
           </Reveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {challenges.map((c, i) => (
-              <Reveal key={c.title} variant="up" delay={i * 80}>
+              <Reveal key={c.title} variant="up" delay={i * 90}>
                 <div className="group rounded-2xl bg-white border border-gray-100 p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 h-full">
                   <span className="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-blue-50 text-blue-600 mb-4 p-3">
                     {c.icon}
@@ -318,19 +320,21 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-white py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal variant="up" className="text-center mb-10 sm:mb-14">
-            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">What We Do</p>
-            <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
-              Technology Services Built Around Your Business.
-            </h2>
-            <p className="mt-4 max-w-2xl mx-auto text-gray-500">
-              We combine technical expertise, thoughtful design, and a practical understanding of business needs
-              to develop solutions that make technology more useful in everyday operations.
-            </p>
+          <Reveal variant="up">
+            <div className="text-center mb-10 sm:mb-14">
+              <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">What We Do</p>
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                Technology Services Built Around Your Business.
+              </h2>
+              <p className="mt-4 max-w-2xl mx-auto text-gray-500">
+                We combine technical expertise, thoughtful design, and a practical understanding of business needs
+                to develop solutions that make technology more useful in everyday operations.
+              </p>
+            </div>
           </Reveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((s, i) => (
-              <Reveal key={s.title} variant="up" delay={i * 70}>
+              <Reveal key={s.title} variant="up" delay={i * 80}>
                 <Link href="/services"
                   className="group relative rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 overflow-hidden block h-full">
                   <span className="absolute left-0 top-6 bottom-6 w-1 rounded-full bg-gradient-to-b from-blue-500 to-blue-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
@@ -356,19 +360,21 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-gray-50 py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal variant="up" className="text-center mb-10 sm:mb-14">
-            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Industries We Support</p>
-            <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
-              Supporting Businesses Across Different Industries.
-            </h2>
-            <p className="mt-4 max-w-2xl mx-auto text-gray-500">
-              Every industry has its own challenges. Our approach begins by understanding your business model,
-              your customers, and the processes you want to improve.
-            </p>
+          <Reveal variant="up">
+            <div className="text-center mb-10 sm:mb-14">
+              <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Industries We Support</p>
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                Supporting Businesses Across Different Industries.
+              </h2>
+              <p className="mt-4 max-w-2xl mx-auto text-gray-500">
+                Every industry has its own challenges. Our approach begins by understanding your business model,
+                your customers, and the processes you want to improve.
+              </p>
+            </div>
           </Reveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {industries.map((ind, i) => (
-              <Reveal key={ind.title} variant="up" delay={i * 70}>
+              <Reveal key={ind.title} variant="up" delay={i * 80}>
                 <div className="group rounded-2xl bg-white border border-gray-100 p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 h-full">
                   <span className="text-3xl mb-3 block">{ind.icon}</span>
                   <h3 className="text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{ind.title}</h3>
@@ -385,11 +391,13 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-white py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal variant="up" className="text-center mb-10 sm:mb-14">
-            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Our Process</p>
-            <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
-              A Straightforward Approach to Better Technology.
-            </h2>
+          <Reveal variant="up">
+            <div className="text-center mb-10 sm:mb-14">
+              <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Our Process</p>
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                A Straightforward Approach to Better Technology.
+              </h2>
+            </div>
           </Reveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, i) => (
@@ -465,47 +473,55 @@ export default function Home() {
           OUR VISION
       ══════════════════════════════════════════════════ */}
       <section className="bg-white py-14 sm:py-20">
-        <Reveal variant="fade" className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Our Vision</p>
-          <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
-            Making Useful Technology Accessible to More Businesses.
-          </h2>
-          <p className="mt-5 text-gray-600 leading-relaxed">
-            We believe businesses of every size should have the opportunity to benefit from practical
-            technology. Our goal is to bring skilled people together, understand real business challenges,
-            and create solutions that help businesses operate more efficiently and pursue new opportunities.
-          </p>
-        </Reveal>
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
+          <Reveal variant="fade">
+            <div>
+              <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Our Vision</p>
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                Making Useful Technology Accessible to More Businesses.
+              </h2>
+              <p className="mt-5 text-gray-600 leading-relaxed">
+                We believe businesses of every size should have the opportunity to benefit from practical
+                technology. Our goal is to bring skilled people together, understand real business challenges,
+                and create solutions that help businesses operate more efficiently and pursue new opportunities.
+              </p>
+            </div>
+          </Reveal>
+        </div>
       </section>
 
       {/* ══════════════════════════════════════════════════
           FINAL CTA
       ══════════════════════════════════════════════════ */}
       <section className="bg-gray-50 border-t border-gray-100 py-16 sm:py-24">
-        <Reveal variant="up" className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
-            {"Let's Find the Right Technology"}
-            <span className="block bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
-              for Your Business.
-            </span>
-          </h2>
-          <p className="mt-4 text-gray-500 text-lg">
-            Whether you want to establish your digital presence, improve an existing process, or explore
-            a custom software solution — we are ready to listen and help you find the right path forward.
-          </p>
-          <div className="mt-10 flex flex-wrap justify-center gap-4">
-            <Link href="/contact"
-              className="group inline-flex items-center gap-2 rounded-full px-8 py-4 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
-              style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
-              Discuss Your Project
-              <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
-            </Link>
-            <Link href="/services"
-              className="inline-flex items-center gap-2 rounded-full border border-gray-300 px-8 py-4 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600">
-              Explore Our Services
-            </Link>
-          </div>
-        </Reveal>
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
+          <Reveal variant="up">
+            <div>
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                {"Let's Find the Right Technology"}
+                <span className="block bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
+                  for Your Business.
+                </span>
+              </h2>
+              <p className="mt-4 text-gray-500 text-lg">
+                Whether you want to establish your digital presence, improve an existing process, or explore
+                a custom software solution — we are ready to listen and help you find the right path forward.
+              </p>
+              <div className="mt-10 flex flex-wrap justify-center gap-4">
+                <Link href="/contact"
+                  className="group inline-flex items-center gap-2 rounded-full px-8 py-4 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
+                  style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
+                  Discuss Your Project
+                  <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
+                </Link>
+                <Link href="/services"
+                  className="inline-flex items-center gap-2 rounded-full border border-gray-300 px-8 py-4 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600">
+                  Explore Our Services
+                </Link>
+              </div>
+            </div>
+          </Reveal>
+        </div>
       </section>
     </>
   );
