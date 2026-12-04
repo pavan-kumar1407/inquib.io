@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import HeroSlider from "./components/HeroSlider";
+import Reveal from "./components/Reveal";
 
 /* ─── data ──────────────────────────────────────────────── */
 
@@ -286,7 +287,7 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-gray-50 py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10 sm:mb-14">
+          <Reveal variant="up" className="text-center mb-10 sm:mb-14">
             <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Common Challenges</p>
             <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
               Every Business Has Challenges.<br className="hidden sm:block" /> Technology Can Help.
@@ -295,17 +296,18 @@ export default function Home() {
               Managing a growing business takes time, coordination, and the right tools. When processes
               remain manual or a business lacks a strong online presence, opportunities can be harder to capture.
             </p>
-          </div>
+          </Reveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {challenges.map(c => (
-              <div key={c.title}
-                className="group rounded-2xl bg-white border border-gray-100 p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-                <span className="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-blue-50 text-blue-600 mb-4 p-3">
-                  {c.icon}
-                </span>
-                <h3 className="text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{c.title}</h3>
-                <p className="mt-2 text-sm text-gray-500 leading-relaxed">{c.desc}</p>
-              </div>
+            {challenges.map((c, i) => (
+              <Reveal key={c.title} variant="up" delay={i * 80}>
+                <div className="group rounded-2xl bg-white border border-gray-100 p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 h-full">
+                  <span className="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-blue-50 text-blue-600 mb-4 p-3">
+                    {c.icon}
+                  </span>
+                  <h3 className="text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{c.title}</h3>
+                  <p className="mt-2 text-sm text-gray-500 leading-relaxed">{c.desc}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -316,7 +318,7 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-white py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10 sm:mb-14">
+          <Reveal variant="up" className="text-center mb-10 sm:mb-14">
             <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">What We Do</p>
             <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
               Technology Services Built Around Your Business.
@@ -325,23 +327,25 @@ export default function Home() {
               We combine technical expertise, thoughtful design, and a practical understanding of business needs
               to develop solutions that make technology more useful in everyday operations.
             </p>
-          </div>
+          </Reveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map(s => (
-              <Link key={s.title} href="/services"
-                className="group relative rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 overflow-hidden">
-                <span className="absolute left-0 top-6 bottom-6 w-1 rounded-full bg-gradient-to-b from-blue-500 to-blue-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                <span className={`inline-flex h-13 w-13 items-center justify-center rounded-2xl ${s.bg} ${s.tc} p-3 transition-transform duration-300 group-hover:scale-110`}>
-                  {s.icon}
-                </span>
-                <h3 className="mt-4 text-base font-bold text-gray-900 transition-colors duration-200 group-hover:text-blue-600">
-                  {s.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-gray-500">{s.desc}</p>
-                <span className="mt-4 inline-block text-xs font-semibold text-blue-600 opacity-0 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-1">
-                  Learn More →
-                </span>
-              </Link>
+            {services.map((s, i) => (
+              <Reveal key={s.title} variant="up" delay={i * 70}>
+                <Link href="/services"
+                  className="group relative rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 overflow-hidden block h-full">
+                  <span className="absolute left-0 top-6 bottom-6 w-1 rounded-full bg-gradient-to-b from-blue-500 to-blue-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                  <span className={`inline-flex h-13 w-13 items-center justify-center rounded-2xl ${s.bg} ${s.tc} p-3 transition-transform duration-300 group-hover:scale-110`}>
+                    {s.icon}
+                  </span>
+                  <h3 className="mt-4 text-base font-bold text-gray-900 transition-colors duration-200 group-hover:text-blue-600">
+                    {s.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-gray-500">{s.desc}</p>
+                  <span className="mt-4 inline-block text-xs font-semibold text-blue-600 opacity-0 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-1">
+                    Learn More →
+                  </span>
+                </Link>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -352,7 +356,7 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-gray-50 py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10 sm:mb-14">
+          <Reveal variant="up" className="text-center mb-10 sm:mb-14">
             <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Industries We Support</p>
             <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
               Supporting Businesses Across Different Industries.
@@ -361,15 +365,16 @@ export default function Home() {
               Every industry has its own challenges. Our approach begins by understanding your business model,
               your customers, and the processes you want to improve.
             </p>
-          </div>
+          </Reveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {industries.map(ind => (
-              <div key={ind.title}
-                className="group rounded-2xl bg-white border border-gray-100 p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-                <span className="text-3xl mb-3 block">{ind.icon}</span>
-                <h3 className="text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{ind.title}</h3>
-                <p className="mt-2 text-sm text-gray-500 leading-relaxed">{ind.desc}</p>
-              </div>
+            {industries.map((ind, i) => (
+              <Reveal key={ind.title} variant="up" delay={i * 70}>
+                <div className="group rounded-2xl bg-white border border-gray-100 p-7 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 h-full">
+                  <span className="text-3xl mb-3 block">{ind.icon}</span>
+                  <h3 className="text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{ind.title}</h3>
+                  <p className="mt-2 text-sm text-gray-500 leading-relaxed">{ind.desc}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -380,26 +385,27 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-white py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10 sm:mb-14">
+          <Reveal variant="up" className="text-center mb-10 sm:mb-14">
             <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Our Process</p>
             <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
               A Straightforward Approach to Better Technology.
             </h2>
-          </div>
+          </Reveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, i) => (
-              <div key={step.n}
-                className="group relative rounded-2xl bg-gray-50 border border-gray-100 p-7 shadow-sm text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white overflow-hidden">
-                {i < steps.length - 1 && (
-                  <div aria-hidden className="hidden lg:block absolute top-10 -right-3 w-6 h-0.5 bg-gray-200 z-10" />
-                )}
-                <span className="text-3xl block mb-3">{step.icon}</span>
-                <span className="inline-block text-2xl font-extrabold bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
-                  {step.n}
-                </span>
-                <h3 className="mt-2 text-sm font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{step.title}</h3>
-                <p className="mt-2 text-xs text-gray-500 leading-relaxed">{step.desc}</p>
-              </div>
+              <Reveal key={step.n} variant="up" delay={i * 100}>
+                <div className="group relative rounded-2xl bg-gray-50 border border-gray-100 p-7 shadow-sm text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white overflow-hidden h-full">
+                  {i < steps.length - 1 && (
+                    <div aria-hidden className="hidden lg:block absolute top-10 -right-3 w-6 h-0.5 bg-gray-200 z-10" />
+                  )}
+                  <span className="text-3xl block mb-3">{step.icon}</span>
+                  <span className="inline-block text-2xl font-extrabold bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
+                    {step.n}
+                  </span>
+                  <h3 className="mt-2 text-sm font-bold text-gray-900 group-hover:text-blue-600 transition-colors">{step.title}</h3>
+                  <p className="mt-2 text-xs text-gray-500 leading-relaxed">{step.desc}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -410,46 +416,48 @@ export default function Home() {
       ══════════════════════════════════════════════════ */}
       <section className="bg-gray-50 py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-12 lg:grid-cols-2 items-center">
-          {/* copy */}
-          <div>
-            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Why Inquib</p>
-            <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl leading-tight">
-              A Business-First Approach{" "}
-              <span className="block bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
-                to Technology.
-              </span>
-            </h2>
-            <p className="mt-5 text-gray-600 leading-relaxed">
-              We believe businesses of every size deserve access to practical technology. Our goal is
-              to understand real business challenges and create solutions that help businesses operate
-              more efficiently and pursue new opportunities.
-            </p>
-            <ul className="mt-8 space-y-5">
-              {principles.map(item => (
-                <li key={item.title} className="flex gap-4">
-                  <span className="mt-0.5 text-2xl shrink-0">{item.icon}</span>
-                  <div>
-                    <p className="text-sm font-semibold text-gray-900">{item.title}</p>
-                    <p className="text-sm text-gray-500 mt-0.5">{item.desc}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* visual */}
-          <div className="relative flex justify-center overflow-hidden py-6">
-            <div className="relative h-64 w-64 sm:h-80 sm:w-80 rounded-3xl flex items-center justify-center shadow-2xl overflow-hidden"
-              style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
-              <div aria-hidden className="absolute inset-0 opacity-10"
-                style={{ backgroundImage: "radial-gradient(circle at 30% 30%, white 1px, transparent 1px)", backgroundSize: "28px 28px" }} />
-              <Image src="/nav.png" alt="Inquib" width={200} height={200} className="object-contain relative z-10 w-36 sm:w-48 h-auto" />
+          <Reveal variant="left">
+            <div>
+              <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Why Inquib</p>
+              <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl leading-tight">
+                A Business-First Approach{" "}
+                <span className="block bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
+                  to Technology.
+                </span>
+              </h2>
+              <p className="mt-5 text-gray-600 leading-relaxed">
+                We believe businesses of every size deserve access to practical technology. Our goal is
+                to understand real business challenges and create solutions that help businesses operate
+                more efficiently and pursue new opportunities.
+              </p>
+              <ul className="mt-8 space-y-5">
+                {principles.map(item => (
+                  <li key={item.title} className="flex gap-4">
+                    <span className="mt-0.5 text-2xl shrink-0">{item.icon}</span>
+                    <div>
+                      <p className="text-sm font-semibold text-gray-900">{item.title}</p>
+                      <p className="text-sm text-gray-500 mt-0.5">{item.desc}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </div>
-            <div className="absolute -bottom-5 -right-5 h-24 w-24 rounded-2xl opacity-20 hidden sm:block"
-              style={{ background: "linear-gradient(135deg,#0099ff,#0044bb)" }} />
-            <div className="absolute -top-5 -left-5 h-16 w-16 rounded-xl opacity-15 hidden sm:block"
-              style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }} />
-          </div>
+          </Reveal>
+
+          <Reveal variant="right">
+            <div className="relative flex justify-center overflow-hidden py-6">
+              <div className="relative h-64 w-64 sm:h-80 sm:w-80 rounded-3xl flex items-center justify-center shadow-2xl overflow-hidden"
+                style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
+                <div aria-hidden className="absolute inset-0 opacity-10"
+                  style={{ backgroundImage: "radial-gradient(circle at 30% 30%, white 1px, transparent 1px)", backgroundSize: "28px 28px" }} />
+                <Image src="/nav.png" alt="Inquib" width={200} height={200} className="object-contain relative z-10 w-36 sm:w-48 h-auto" />
+              </div>
+              <div className="absolute -bottom-5 -right-5 h-24 w-24 rounded-2xl opacity-20 hidden sm:block"
+                style={{ background: "linear-gradient(135deg,#0099ff,#0044bb)" }} />
+              <div className="absolute -top-5 -left-5 h-16 w-16 rounded-xl opacity-15 hidden sm:block"
+                style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }} />
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -457,7 +465,7 @@ export default function Home() {
           OUR VISION
       ══════════════════════════════════════════════════ */}
       <section className="bg-white py-14 sm:py-20">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
+        <Reveal variant="fade" className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Our Vision</p>
           <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
             Making Useful Technology Accessible to More Businesses.
@@ -467,14 +475,14 @@ export default function Home() {
             technology. Our goal is to bring skilled people together, understand real business challenges,
             and create solutions that help businesses operate more efficiently and pursue new opportunities.
           </p>
-        </div>
+        </Reveal>
       </section>
 
       {/* ══════════════════════════════════════════════════
           FINAL CTA
       ══════════════════════════════════════════════════ */}
       <section className="bg-gray-50 border-t border-gray-100 py-16 sm:py-24">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
+        <Reveal variant="up" className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
             {"Let's Find the Right Technology"}
             <span className="block bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
@@ -497,7 +505,7 @@ export default function Home() {
               Explore Our Services
             </Link>
           </div>
-        </div>
+        </Reveal>
       </section>
     </>
   );
